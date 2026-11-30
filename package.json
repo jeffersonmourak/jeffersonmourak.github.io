@@ -22,19 +22,19 @@
 		"packages/*"
 	],
 	"devDependencies": {
-		"@babel/cli": "^8.1.0",
-		"@babel/core": "^8.1.0",
+		"@babel/cli": "^8.1.4",
+		"@babel/core": "^8.1.4",
 		"@babel/preset-typescript": "^8.0.7",
-		"@biomejs/biome": "^2.6.6",
-		"@observablehq/notebook-kit": "^2.10.0",
-		"@types/lodash": "^4.17.27",
+		"@biomejs/biome": "^2.6.9",
+		"@observablehq/notebook-kit": "^2.12.0",
+		"@types/lodash": "^4.17.28",
 		"@types/uuid": "^11.0.0",
 		"markdownlint-cli2": "^0.23.3"
 	},
 	"dependencies": {
 		"circ-renderer": "workspace:*",
 		"lodash": "^4.18.1",
-		"posthog-js": "^1.447.4",
+		"posthog-js": "^1.456.2",
 		"sillyname": "^0.1.0",
 		"tslib": "^2.9.1",
 		"uuid": "^14.0.3"
